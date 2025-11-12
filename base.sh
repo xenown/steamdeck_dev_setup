@@ -11,6 +11,8 @@ apps_to_install=(
     org.videolan.VLC             # Video playback
     org.audacityteam.Audacity    # Recording, sound editing
     io.github.dvlv.boxbuddyrs    # Distrobox image management
+    org.flameshot.Flameshot      # Screenshots
+    org.gnome.Calculator         # Calculator
 )
 
 echo "Starting installation of applications from Flathub..."
