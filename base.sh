@@ -13,6 +13,7 @@ apps_to_install=(
     io.github.dvlv.boxbuddyrs    # Distrobox image management
     org.flameshot.Flameshot      # Screenshots
     org.gnome.Calculator         # Calculator
+    org.signal.Signal            # Signal
 )
 
 echo "Starting installation of applications from Flathub..."
