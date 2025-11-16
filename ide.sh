@@ -40,3 +40,6 @@ echo "✅ Downloaded: $FILE_NAME"
 echo "📦 Installing .deb package (requires sudo)..."
 sudo dpkg -i "$FILE_NAME" || sudo apt-get -f install -y
 
+# Expose codium as a launchable app from explorer
+distrobox-export --app codium
+
